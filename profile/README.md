@@ -1,7 +1,9 @@
 # Maziwa Lab
 
-酪農の牧場で使う、小さな機械をつくっています。
-We make small machines for dairy farms.
+農家の負担を軽くする IoT の機械を、安い値段でつくっています。
+毎月お金がかかるサブスクではなく、一度買えばずっと使える売り切りにしています。
+
+We make low-cost IoT devices that ease the workload of farmers — sold once, with no monthly fees.
 
 - カラス撃退器（開発中） / Crow repeller (in development)
 - 牛の首輪センサー（開発中） / Cattle collar sensor (in development)
